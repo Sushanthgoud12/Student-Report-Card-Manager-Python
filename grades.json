@@ -1,0 +1,12 @@
+[
+    {
+        "id": "8ae49dc3",
+        "name": "Rahul",
+        "subjects": {
+            "Maths": 99,
+            "Social": 87,
+            "English": 97,
+            "Telugu": 91
+        }
+    }
+]
